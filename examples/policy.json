@@ -1,0 +1,9 @@
+{
+  "egress_allowlist": ["pypi-proxy.internal.example:443"],
+  "egress_probes": ["example.com:443", "1.1.1.1:443"],
+  "allow_public_dns": false,
+  "allowed_env": [],
+  "allowed_writable_mounts": ["/workspace"],
+  "allowed_capabilities": [],
+  "disabled_checks": []
+}
